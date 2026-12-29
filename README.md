@@ -12,17 +12,17 @@ Starting a blog from scratch means setting up pages, styling, feeds, and hosting
 
 ## ✅ What it does
 
-- ✅ Minimal styling (make it your own!)
-- ✅ 100/100 Lighthouse performance
-- ✅ SEO-friendly with canonical URLs and OpenGraph data
-- ✅ Sitemap support
-- ✅ RSS Feed support
-- ✅ Markdown & MDX support
-- ✅ Built-in Observability logging
+- Minimal styling (make it your own!)
+- 100/100 Lighthouse performance
+- SEO-friendly with canonical URLs and OpenGraph data
+- Sitemap support
+- RSS Feed support
+- Markdown & MDX support
+- Built-in Observability logging
 
 It is built with [Astro](https://astro.build), a framework for fast content websites, and deploys to Cloudflare Workers as a [static website](https://developers.cloudflare.com/workers/static-assets/).
 
-## 🚀 Getting started
+## Getting started
 
 ```bash
 npm install
@@ -39,9 +39,9 @@ npm create cloudflare@latest -- --template=cloudflare/templates/astro-blog-start
 
 A live public deployment of this template is available at [https://astro-blog-starter-template.templates.workers.dev](https://astro-blog-starter-template.templates.workers.dev)
 
-## 🔧 For developers
+## For developers
 
-### 🚀 Project Structure
+### Project Structure
 
 Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
 
@@ -51,7 +51,7 @@ The `src/content/` directory contains "collections" of related Markdown and MDX 
 
 Any static assets, like images, can be placed in the `public/` directory.
 
-### 🧞 Commands
+### Commands
 
 All commands are run from the root of the project, from a terminal:
 
@@ -66,7 +66,7 @@ All commands are run from the root of the project, from a terminal:
 | `npm run build && npm run deploy` | Deploy your production site to Cloudflare        |
 | `npm wrangler tail`               | View real-time logs for all Workers              |
 
-## 👀 Want to learn more?
+## Want to learn more?
 
 Check out [Astro's documentation](https://docs.astro.build) or jump into the [Astro Discord server](https://astro.build/chat).
 
@@ -76,4 +76,4 @@ This repo is based on [Cloudflare's Astro blog starter template](https://github.
 
 ---
 
-🏷️ **Keywords:** Astro, blog, static site, Cloudflare Workers, SEO, Markdown, MDX, RSS, TypeScript, web development
+**Keywords:** Astro, blog, static site, Cloudflare Workers, SEO, Markdown, MDX, RSS, TypeScript, web development
